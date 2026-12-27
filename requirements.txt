@@ -1,0 +1,8 @@
+Flask
+requests
+urllib3
+pycryptodome
+protobuf-decoder
+httpx
+google-play-scraper
+protobuf
